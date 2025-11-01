@@ -1,5 +1,6 @@
-﻿using System;
-using System.Collections.Generic; // Necesario para usar Stack<T>
+﻿//stack generica
+using System;
+using System.Collections.Generic; // Necesario para usar Stack<T>      
 
 ///
 class Program
@@ -25,7 +26,7 @@ class Program
             // Verifica que la entrada sea un número
             if (!int.TryParse(Console.ReadLine(), out opcion))
             {
-                Console.WriteLine("❌ Opción inválida.\n");
+                Console.WriteLine("Opción inválida.\n");
                 continue;
             }
 
